@@ -1,0 +1,7 @@
+User-agent: *
+Disallow: /backup-fe3c9ae97a44
+Disallow: /old-admin/d3e1a7820849
+Disallow: /api/v0/debug/8aa3282183a5
+Disallow: /internal/export-c8c0f370b730
+Disallow: /.env-63327ee5976c
+Disallow: /backup-45d2664d9b45

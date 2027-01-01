@@ -1,0 +1,11 @@
+{
+  "filterName": "access-key-used-outside-allowlist",
+  "filterPattern": "{ ($.userIdentity.type = \"IAMUser\") && ($.userIdentity.accessKeyId = \"AKIA*\") && ($.sourceIPAddress != \"198.51.100.10\") && ($.sourceIPAddress != \"192.0.2.10\") }",
+  "metricTransformations": [
+    {
+      "metricName": "AccessKeyOutsideAllowlist",
+      "metricNamespace": "Security/AiTrap",
+      "metricValue": "1"
+    }
+  ]
+}

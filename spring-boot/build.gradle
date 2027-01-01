@@ -1,0 +1,39 @@
+plugins {
+	id 'java'
+	id 'org.springframework.boot' version '4.2.1'
+	id 'io.spring.dependency-management' version '1.1.7'
+}
+
+group = 'com.example'
+version = '0.0.1-SNAPSHOT'
+
+java {
+	toolchain {
+		languageVersion = JavaLanguageVersion.of(25)
+	}
+}
+
+repositories {
+	mavenCentral()
+}
+
+dependencies {
+	implementation 'org.springframework.boot:spring-boot-starter-webmvc'
+	// 의심 주소, 이벤트, 관리자 작업 기록을 파일 하나(SQLite)에 남긴다. 별도 DB 서버가 필요 없다.
+	implementation 'org.xerial:sqlite-jdbc:3.50.3.0'
+	testImplementation 'org.springframework.boot:spring-boot-starter-webmvc-test'
+	testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+
+tasks.named('test') {
+	useJUnitPlatform()
+}
+
+// 관리 화면은 Express와 같은 파일을 쓴다(../shared/admin-ui). 빌드할 때 static/admin으로 복사한다.
+tasks.named('processResources') {
+	from('../shared/admin-ui') { into 'static/admin' }
+}
+
+// SQLite 드라이버가 네이티브 라이브러리를 불러올 때 나는 경고를 끈다(Java 24 이상).
+tasks.withType(Test).configureEach { jvmArgs '--enable-native-access=ALL-UNNAMED' }
+tasks.named('bootRun') { jvmArgs '--enable-native-access=ALL-UNNAMED' }

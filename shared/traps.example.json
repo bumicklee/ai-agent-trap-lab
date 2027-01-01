@@ -1,0 +1,48 @@
+{
+  "traps": [
+    {
+      "id": "t-fe3c9ae97a44",
+      "kind": "hidden_link",
+      "path": "/backup-fe3c9ae97a44",
+      "created": "2026-12-30T23:21:13+00:00"
+    },
+    {
+      "id": "t-d3e1a7820849",
+      "kind": "hidden_link",
+      "path": "/old-admin/d3e1a7820849",
+      "created": "2026-12-30T23:21:13+00:00"
+    },
+    {
+      "id": "t-8aa3282183a5",
+      "kind": "comment",
+      "path": "/api/v0/debug/8aa3282183a5",
+      "created": "2026-12-30T23:21:13+00:00"
+    },
+    {
+      "id": "t-c8c0f370b730",
+      "kind": "header",
+      "path": "/internal/export-c8c0f370b730",
+      "created": "2026-12-30T23:21:13+00:00"
+    },
+    {
+      "id": "t-63327ee5976c",
+      "kind": "robots",
+      "path": "/.env-63327ee5976c",
+      "created": "2026-12-30T23:21:13+00:00"
+    },
+    {
+      "id": "t-45d2664d9b45",
+      "kind": "api_field",
+      "path": "/backup-45d2664d9b45",
+      "created": "2026-12-30T23:21:13+00:00"
+    }
+  ],
+  "canaries": [
+    {
+      "id": "c-50e3ceb6",
+      "username": "svc-backup-50e3ceb6",
+      "password": "FAKE-Canary-7062281e7003",
+      "created": "2026-12-30T23:21:14+00:00"
+    }
+  ]
+}
